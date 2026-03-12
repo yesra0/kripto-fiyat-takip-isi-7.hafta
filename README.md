@@ -1,0 +1,1 @@
+# kripto-fiyat-takip-isi-7.hafta
