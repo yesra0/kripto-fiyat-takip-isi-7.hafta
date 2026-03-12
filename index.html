@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Kripto Fiyat Takipçisi</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Font Awesome İkonları -->
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+```
+
+</head>
+
+<body>
+
+```
+<div class="container">
+
+    <header>
+        <h1> Kripto Para Fiyatları</h1>
+        <p>Güncel kripto fiyatlarını takip edin</p>
+    </header>
+
+    <main class="card">
+
+        <!-- Bitcoin -->
+        <div class="coin-row">
+            <div class="coin-info">
+                <i class="fa-brands fa-bitcoin"></i>
+                <span>Bitcoin</span>
+            </div>
+            <span id="btc">Loading...</span>
+        </div>
+
+        <!-- Ethereum -->
+        <div class="coin-row">
+            <div class="coin-info">
+                <i class="fa-brands fa-ethereum"></i>
+                <span>Ethereum</span>
+            </div>
+            <span id="eth">Loading...</span>
+        </div>
+
+        <!-- Dogecoin -->
+        <div class="coin-row">
+            <div class="coin-info">
+                <i class="fa-solid fa-dog"></i>
+                <span>Dogecoin</span>
+            </div>
+            <span id="doge">Loading...</span>
+        </div>
+
+        <!-- Güncelleme zamanı -->
+        <div class="update-info">
+            Son Güncelleme:
+            <span id="time">-</span>
+        </div>
+
+        <!-- Yenile Butonu -->
+        <button onclick="getPrices()">
+            <i class="fa-solid fa-rotate"></i>
+            Fiyatları Yenile
+        </button>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+```
+
+</body>
+
+</html>
